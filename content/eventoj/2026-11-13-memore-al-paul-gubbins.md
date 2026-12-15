@@ -7,6 +7,7 @@ eventaservo: e9ab4d
 loko: Highbury
 openstreetmap: https://www.openstreetmap.org/way/250635446
 googlemaps: https://maps.app.goo.gl/GhUo8SitGRomvG8Y8
+fotoj: https://photos.app.goo.gl/5LVetP6TCp1WbRHA6
 menu:
   main:
     parent: "Eventoj"

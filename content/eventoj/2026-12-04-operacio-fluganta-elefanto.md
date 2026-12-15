@@ -6,6 +6,7 @@ eventaservo: 3c5c2c
 loko: Zoom
 openstreetmap: 
 googlemaps: 
+youtube: Pkrah85fSLA
 menu:
   main:
     parent: "Eventoj"

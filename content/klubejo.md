@@ -21,7 +21,9 @@ Aktoris ĉe ni klubanoj, laŭ la teatraĵeto [*Provludo en la klubejo*](/libraro
 
 ## Fotoj
 
-* [Highbury (lud-vespero) - 9a de oktobro 2026](https://photos.app.goo.gl/ifX3ghPjBJE9J7Up7) - ([eventa paĝo](2026-10-09-ni-ludu-tabuon))
+* [Highbury (Zamenhofa vespero) – 11a de decembro 2026](https://photos.app.goo.gl/mcMaMYhxEM6j3CCQ9) - ([eventa paĝo](/eventoj/2026-12-11-zamenhof-festo))
+* [Highbury (Memorvespero pri Paul Gubbins) – 13a de novembro 2026](https://photos.app.goo.gl/5LVetP6TCp1WbRHA6) - ([eventa paĝo](/eventoj/2026-11-13-memore-al-paul-gubbins))
+* [Highbury (lud-vespero) - 9a de oktobro 2026](https://photos.app.goo.gl/ifX3ghPjBJE9J7Up7) - ([eventa paĝo](/eventoj/2026-10-09-ni-ludu-tabuon))
 * [Park-promeno en Londono, kun vizitantoj - 25a de julio 2026](https://photos.app.goo.gl/yFYMq6RezTtVAbQx6)
 * [Grupa promeno kaj leonoj - 15a de julio 2026](https://photos.app.goo.gl/6buWPjAnqTvs6cHg8) - ([eventa paĝo](/eventoj/2026-07-05-leona-promeno))
 * [Highbury, lingva semanario pri arboj - 12an de junio 2026](https://photos.app.goo.gl/MvgoCJohR7tjKJvFA) - ([eventa paĝo](/eventoj/2026-06-12-lingva-seminario))

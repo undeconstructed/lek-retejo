@@ -6,6 +6,7 @@ eventaservo: 358293
 loko: Zoom
 openstreetmap: 
 googlemaps: 
+youtube: d5J2FuTG1RQ
 menu:
   main:
     parent: "Eventoj"
